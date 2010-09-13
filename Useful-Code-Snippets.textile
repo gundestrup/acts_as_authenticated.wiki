@@ -1,0 +1,46 @@
+Here are some helpful code snippets – how to check if a user is logged in, how to display conditional content based on the type of user or if they are logged in, etc.
+
+If you have something you think would be useful to other people using these plugins, feel free to add to this list
+Testing for a logged-in user in a view
+
+    <h3>Add comment</h3>
+    <% if logged_in? %>
+      <!-- Your comment form here. -->
+    <% else %>
+      <p>You must be logged in to comment.</p>
+    <% end %>
+
+Conditional partials
+
+    <div id="leftcolumn">
+        <% if logged_in? %>
+        <%= render(:partial => "shared/sideNavUser") %>
+        <% else %>
+        <%= render(:partial => "shared/sideNavLogin") %>
+        <% end %>
+    </div>
+
+Testing for a logged-in user in a view (alternative)
+
+I have had issues with using the ’@’ instance variable notation inside of views. So, for example, @current_user never seems to work for me. However, ‘self’ works instead. So, I use the following snippet inside views:
+
+    <h3>Welcome user</h3>
+    <% if logged_in? %>
+      <p>Welcome, <%= self.current_user.login %></p>
+    <% else %>
+      <!-- login form goes here -->
+    <% end %>
+
+Alternate for current user
+
+  current_user
+
+
+(or whatever your accounted model is named) should work.
+So, if your model is
+
+Member
+
+, there should be a
+
+  current_member

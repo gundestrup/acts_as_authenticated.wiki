@@ -2,7 +2,7 @@ Add these to your files
 
 account_controller.rb
 
-
+<pre>
 #
 #Edit User
 #
@@ -23,28 +23,30 @@ account_controller.rb
             render :action => 'edit'
         end
     end
+</pre>
 
 create the following views
 
 _userForm.rhtml
 
-
+<pre>
 <%= error_messages_for 'user' %>
 <!--[form:user]-->
 <!-- all custom fields here -->
 <p><label for="user_email">Email Address</label><br/>
 <%= text_field 'user', 'email'  %></p>
 <!--[eoform:user]-->
+</pre>
 
 edit.rhtml
 
-
+<pre>
 <p>Edit your details</p>
 <%= start_form_tag :action => 'update' %>
     <%= render :partial => 'userForm' %>
     <%= submit_tag 'Edit' %>
 <%= end_form_tag %>
-
+</pre>
 
 Is this a really bad way to do this? What is to stop someone from building a request that will reset the users password or change their login?
 :: It should be safe if the model is protected with attr_protected or attr_accessible
@@ -64,9 +66,9 @@ but adding that causes a ton of tests to fail, it seems to mess up the default s
 Anyone else have better suggestions
 
 The defaults test all assume that none of the attributes are protected. You’ll need to edit them to make sure that :login isn’t being auto-assigned. When you need to assign :login from a form, don’t use User#create, do it like this:
-
+<pre>
 @user = User.new(params[:user])
 @user.login = params[:user][:login]
 @user.save
-
+</pre>
 You’ll want to restrict this kind of action to, say, Admins who have the right to change logins.

@@ -2,8 +2,8 @@ Welcome to the acts_as_authenticated wiki!<br/>
 The following has been taken directory from the web archive.org <br/>
 <br/>
 Please note that acts_as_authenticated, is no longer activlyed developed/maintained.<br/>
-AAA was created by: technoweenie
-AAA was salved by: gundestrup, for future referance/development
+AAA was created by: technoweenie<br/>
+AAA was salved by: gundestrup, for future referance/development<br/>
 <br/>
 Everybody is welcome to pitch in, and update/expand/improce AAA, so please send me a mail, and I will give you write access.
 <br/>

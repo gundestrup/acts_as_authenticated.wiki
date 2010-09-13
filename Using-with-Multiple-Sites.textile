@@ -44,4 +44,5 @@ Check out:
    9.
   10. # ...
   11. end
-http://web.archive.org/web/20071213061701/http://www.railsweenie.com/forums/1/topics/597
+
+http://www.railsweenie.com/forums/1/topics/597

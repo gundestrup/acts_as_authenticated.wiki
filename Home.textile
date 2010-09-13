@@ -1,6 +1,7 @@
 Welcome to the acts_as_authenticated wiki!<br/>
-==The following has been taken directory from the web = =<br/>
+==The following has been taken directory from the web archive.org= =<br/>
 Please note that acts_as_authenticated, is no longer developed/maintained.<br/>
+AAA was created by: technoweenie
 <br/>
 Please use new url (git url)<br/>
 <br/>

@@ -1,0 +1,48 @@
+The first thing to do is add the required methods in lib/authenticated_system.rb. This goes by the account_location default of using an Account model with a #username field for the subdomain name.
+
+   1. module AuthenticatedSystem
+   2. protected
+   3. # Example of integration with account_location plugin:
+   4. def account?
+   5. @account ||= Account.find_by_username(account_subdomain)
+   6. end
+   7.
+   8. # use this method in a before_filter like #login_required
+   9. def account_required
+  10. return true if account?
+  11. redirect_to(:controller => '/account', :action => 'index') and return false
+  12. end
+  13. end
+
+html | txt
+
+Now, when logging in we need to record what domain the user has been authenticated on. You can do this by modifying the #current_user methods:
+
+   1. # still in AuthenticatedSystem...
+   2. def logged_in?
+   3. # Only count the user as logged in if the subdomain matches
+   4. session[account_subdomain] == :authenticated && current_user
+   5. end
+   6.
+   7. # Filter the available users to the current account.
+   8. # This assumes that Account has_many :users
+   9. def current_user
+  10. @current_user ||= session[:user] ? @account.users.find_by_id(session[:user]) : nil
+  11. end
+  12.
+  13. # Store the user id in the session, as well as the current sub domain.
+  14. def current_user=(new_user)
+  15. # Example of integration with account_location plugin:
+  16. session[account_subdomain] = new_user.nil? ? nil : :authenticated
+  17. session[:user] = new_user.nil? ? nil : new_user.id
+  18. @current_user = new_user
+  19. end
+
+html | txt
+
+Be sure to add #account? to the to the list of helper methods:
+
+   1. # The bottom of AuthenticatedSystem...
+   2. def self.included(base)
+   3. base.send :helper_method, :current_user, :logged_in?, :account?
+   4. end

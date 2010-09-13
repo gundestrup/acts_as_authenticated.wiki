@@ -16,7 +16,7 @@ I’ve been working with this one for awhile, but the documentation is rather sp
 
 In rails/:
 
-ruby script/plugin git://github.com/gundestrup/acts_as_authenticated.git 
+ruby script/plugin install git://github.com/gundestrup/acts_as_authenticated.git 
 
 ruby script/generate authenticated user account
 

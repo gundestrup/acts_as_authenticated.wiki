@@ -1,24 +1,28 @@
 Once your authenticated model is set up, you might want to set up email notifications. Acts as Authenticated comes with some basic mailers for this task.
 
-
+<pre>
   script/generate authenticated_mailer user
+</pre>
 
 The mailer uses an Observer to know when to send out notifications. Once generated, you will have to add this to your controller:
 
-
+<pre>
   class AccountController < ActionController::Base
     observer :user_observer
   end
+</pre>
 
 NOTE – The observer method is deprecated in Rails 1.2 and will be removed in 2.0. If you are using 1.2 or later do not add the above code to your AccountController. Instead, in the Rails::Initializer.run do |config| block of config/environment.rb add the following line:
 
+<pre>
 config.active_record.observers = :user_observer
+</pre>
 
 Now, because you typically want to send notification emails because your application requires some kind of activation, the generated mailer and observer assume you have the User Activation stuff set up.
 
 Here are a few controller tests for the mailer:
 
-
+<pre>
 class AccountControllerTest < Test::Unit::TestCase
 
   def setup
@@ -56,13 +60,13 @@ class AccountControllerTest < Test::Unit::TestCase
                              :password => 'quire', :password_confirmation => 'quire' }.merge(options)
   end
 end
-
+</pre>
 
 Change the file models/user_notifier.rb
 
 You will also want to enter a real email or else mail will not be processed by yahoo or google etc.
 
-
+<pre>
   protected
   def setup_email(user)
     @recipients  = "#{user.email}" 
@@ -71,11 +75,11 @@ You will also want to enter a real email or else mail will not be processed by y
     @sent_on     = Time.now
     @body[:user] = user
   end
-
+</pre>
 
 to
 
-
+<pre>
   protected
   def setup_email(user)
     @recipients  = "#{user.email}" 
@@ -84,7 +88,7 @@ to
     @sent_on     = Time.now
     @body[:user] = user
   end
-
+</pre>
 
 Questions
 
@@ -105,20 +109,21 @@ Note
 
 Note: Aha! You also need to configure the environment files (e.g environments/development.rb) with something like:
 
-
+<pre>
 ActionMailer::Base.smtp_settings = {
   :address  => "your smtp server",
   :port  => smtp-port, 
   :domain  => 'your domain'
 } 
+</pre>
 
 Note
 
 Note: If you are using email notification, it would be good to add something like the code below to your user.rb
 
-
+<pre>
 validates_format_of :email, :with => /(^([^@\s]+)@((?:[-_a-z0-9]+\.)+[a-z]{2,})$)|(^$)/i
-
+</pre>
 
 Note
 

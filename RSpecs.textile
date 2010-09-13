@@ -37,3 +37,4 @@ RSpec 1.0 Acts_As_Authenticated Specs
 Any chance these could get included into trunk?
 http://web.archive.org/web/20071228190908/http://rashkovskii.com/articles/2007/01/01/rspec-on-rails-acts_as_authenticated
 http://web.archive.org/web/20071228190908/http://blog.caboo.se/articles/2006/10/29/rspec-on-rails
+http://web.archive.org/web/20071228190908/http://btucker.org/blog/rspec10acts_as_authenticatedspecs.html

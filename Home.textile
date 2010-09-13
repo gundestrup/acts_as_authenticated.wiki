@@ -6,6 +6,8 @@ AAA was created by: technoweenie
 <br/>
 Everybody is welcome to pitch in, and update/expand/improce AAA, so please send me a mail, and I will give you write access.
 <br/>
+Please note, I am having problem with git, so no development with git has happend. Sorry, I will soon start to do some work.<br/>
+-Svend Gundestrup
 h1. Yay! (read why)
 
 You’ve (probably) come to the right place. acts_as_authenticated seems to be the only sane solution if you’re looking for an authentication system generator for rails. Rejoice and use it!

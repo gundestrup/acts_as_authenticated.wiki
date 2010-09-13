@@ -1,7 +1,9 @@
-Welcome to the acts_as_authenticated wiki!
-==The following has been taken directory from the web = =
-Please use new url
-
+Welcome to the acts_as_authenticated wiki!<br/>
+==The following has been taken directory from the web = =<br/>
+Please note that acts_as_authenticated, is no longer developed/maintained.<br/>
+<br/>
+Please use new url (git url)<br/>
+<br/>
 h1. Yay! (read why)
 
 You’ve (probably) come to the right place. acts_as_authenticated seems to be the only sane solution if you’re looking for an authentication system generator for rails. Rejoice and use it!

@@ -3,21 +3,24 @@
 
 User activation is an unfortunate, but usually necessary feature of modern web applications. One way to enable this is by creating two extra fields in your user model:
 
+<pre>
 add_column :users, :activation_code, :string, :limit => 40
 add_column :users, :activated_at, :datetime
+</pre>
 
 Also, you may want to populate the :activated_at column for existing data. The User.authenticate method listed below will not return the user until :activated_at has a value.
 
-
+<pre>
   # using ActiveRecord
   User.update_all ['activated_at = ?', Time.now]
 
   # for MySql
   execute 'update users set activated_at = NOW()'
+</pre>
 
 Now that the columns are in place, you’ll need to update the user model to support this. You’ll want to generate some unique activation code when the user is created, and make sure that #authenticate does not authenticate any users that haven’t been activated.
 
-
+<pre>
   class User < ActiveRecord::Base
     before_create :make_activation_code
 
@@ -45,19 +48,23 @@ Now that the columns are in place, you’ll need to update the user model to sup
       self.activation_code = Digest::SHA1.hexdigest( Time.now.to_s.split(//).sort_by {rand}.join )
     end
   end
+</pre>
 
 Before running the existing unit tests, update the users.yml file under test/fixtures. There are two lines in the file that need uncommenting to populate the new database columns.
 
 Now, you’ll need a controller action to activate a user by a given activation code. Here’s a functional test for it:
 
+<pre>
 def test_should_activate_user
   assert_nil User.authenticate('arthur', 'test')
   get :activate, :id => users(:arthur).activation_code
   assert_equal users(:arthur), User.authenticate('arthur', 'test')
 end
+</pre>
 
 Here’s what the controller action could look like:
 
+<pre>
 def activate
   @user = User.find_by_activation_code(params[:id])
   if @user and @user.activate
@@ -66,12 +73,15 @@ def activate
     flash[:notice] = "Your account has been activated." 
   end
 end
+</pre>
 
 You also may have to add a dummy test in the notifier or your tests will fail. Here is what I did:
 
+<pre>
 def test_dummy_test
   #do nothing
 end
+</pre>
 
 Additional Greg Houston:
 
@@ -81,7 +91,7 @@ In the code below, I use flash[:error] instead of flash[:notice]. My template wi
 
 The tests first… :)
 
-
+<pre>
 class AccountControllerTest < Test::Unit::TestCase
 
   def test_should_not_activate_nil
@@ -100,20 +110,21 @@ class AccountControllerTest < Test::Unit::TestCase
     assert_template "account/activate" 
   end
 end
+</pre>
 
 The account/activate.rhtml…
 
-
+<pre>
 <%= start_form_tag :action => "activate" %>
 <p><label for="activation_code">Activation Code</label><br/>
 <%= text_field_tag(:activation_code, @params[:activation_code], :size=>50 ) %>
 </p>
 <p><%= submit_tag 'Activate' %></p>
 <%= end_form_tag %>
-
+</pre>
 And finally the updated activate method that passes the tests…
 
-  
+  <pre>
   def activate
     if params[:activation_code]
       @user = User.find_by_activation_code(params[:activation_code]) 
@@ -128,7 +139,7 @@ And finally the updated activate method that passes the tests…
       flash.clear
     end
   end  
-
+</pre>
 More from Keegan Quinn:
 
 I’ve made use of the improvements suggested by Greg Houston, and found a small problem. After replacing the activate method with Greg’s version, the original test_should_activate_user no longer works. To get things working again, I replaced the :id symbol in the get method call with :activation_code.
@@ -153,7 +164,7 @@ Suggestion from Tom Henely:
 
 I agree with Greg. An authentication page is very useful, but I wanted to maintain the ability to have users authenticate with a direct link. So I merged the original code with Gregs.
 
-
+<pre>
 def activate
     if params[:activation_code]
       @user = User.find_by_activation_code(params[:activation_code]) 
@@ -175,6 +186,7 @@ def activate
       flash.clear
     end
   end
+</pre>
 
 This checks for both the post from the page and the get that may be passed to it through a direct link.
 
@@ -182,7 +194,7 @@ Suggestion from Labrat:
 
 This is basically a concise re-implementation of the method above. Also doesn’t automatically log in activated users.
 
-
+<pre>
   def activate
     flash.clear  
     return if params[:id]  nil and params[:activation_code]  nil
@@ -195,6 +207,7 @@ This is basically a concise re-implementation of the method above. Also doesn’
       flash[:notice] = “Unable to activate the account.  Please check or enter manually.” 
     end
   end
+</pre>
 
 Bugfix from Barry Hess:
 
@@ -204,7 +217,7 @@ Just add an “if params[:id]” on the back of the first line in the controller
 
 Not a bug, but it may also be useful to stick an else on that if clause and redirect failed activations with a flash[:notice]. This can help resolve confusion when someone forgetfully clicks an activation link a second time. My new app has 8 users and this error case has already occurred. :)
 
-
+<pre>
   def activate
     @user = User.find_by_activation_code(params[:id]) if params[:id]
     if @user and @user.activate
@@ -216,7 +229,7 @@ Not a bug, but it may also be useful to stick an else on that if clause and redi
       flash[:notice] = "It looks like you're trying to activate an account.  Perhaps have already activated this account?" 
     end
   end
-
+</pre>
 
 http://toolmantim.com/article/2007/1/31/skinny_user_activation
 
@@ -229,13 +242,13 @@ Bugfix from Jub:
 If you use “attr_protected :activated_at” as suggest at the top of this page, you have to change your User.activate method, because update_attributes won’t work.
 I changed it for this :
 
-
+<pre>
  def activate
     @activated = true
     self.activated_at = Time.now.utc
     self.activation_code = nil
     self.save!
   end
-
+</pre>
 
 Bugfix from bublik:

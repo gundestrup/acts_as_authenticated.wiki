@@ -6,8 +6,6 @@ AAA was created by: technoweenie
 <br/>
 Everybody is welcome to pitch in, and update/expand/improce AAA, so please send me a mail, and I will give you write access.
 <br/>
-Please note, I am having problem with git, so no development with git has happend. Sorry, I will soon start to do some work.<br/>
--Svend Gundestrup
 h1. Yay! (read why)
 
 You’ve (probably) come to the right place. acts_as_authenticated seems to be the only sane solution if you’re looking for an authentication system generator for rails. Rejoice and use it!
@@ -46,3 +44,7 @@ This almost worked instantly for me! I’m impressed. However, I did have to cha
 Also, I think this package could be even better if it included an “edit account” template.
 
 Careful, User.find and User.findby_id are subtly different. find_by_id would return nil if it can’t find the user. find would raise an exception._
+h1. History
+
+I have created a tag 1.0 to mark the original version.
+Now it time to make sure it works with Rails 2

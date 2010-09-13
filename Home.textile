@@ -2,12 +2,12 @@ Welcome to the acts_as_authenticated wiki!
 ==The following has been taken directory from the web = =
 Please use new url
 
-h1.Yay! (read why)
+h1. Yay! (read why)
 
 You’ve (probably) come to the right place. acts_as_authenticated seems to be the only sane solution if you’re looking for an authentication system generator for rails. Rejoice and use it!
 
 Oh and you really want to see the *"official Acts As Authenticated Stikipad":http://technoweenie.stikipad.com/plugins/show/Acts+as+Authenticated *
-h1.Onwards!
+h1. Onwards!
 
 I’ve been working with this one for awhile, but the documentation is rather sparse. After bugging kevinclark in #rubyonrails all evening, I decided to put this together. ‘AAA’ is my new favorite login framework, it seems the lightest and gets out of the way. It’s just tricky to get started.
 

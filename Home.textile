@@ -45,10 +45,14 @@ Also, I think this package could be even better if it included an “edit accoun
 
 Careful, User.find and User.findby_id are subtly different. find_by_id would return nil if it can’t find the user. find would raise an exception._
 h1. Tags
+
 h2. Tag 1.0
+
 I have created a tag 1.0 to mark the original version.
 The only difference is the readme file.
+
 h2. Tag 2.0
+
 I have created a tag 2.0
 Here the generator creates html.erb files.
 Now it time to make sure it works with Rails 2

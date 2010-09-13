@@ -1,12 +1,14 @@
-In the Application Controller?, add something like:
+In the ApplicationController?, add something like:
 
+<pre>
 require ‘authenticated_system’
 
-class Application Controller? < Action Controller?::Base
+class ApplicationController? < Action Controller?::Base
 
-#Initializing Authentification System for whole site
-include AuthenticatedSystem
-model :user
+  #Initializing Authentification System for whole site
+  include AuthenticatedSystem
+  model :user
 
-before_filter :login_required, :except => [:login, :signup, :logout]  
+  before_filter :login_required, :except => [:login, :signup, :logout]  
 end
+</pre>

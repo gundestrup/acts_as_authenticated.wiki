@@ -37,7 +37,7 @@ current_user.login
 To create a user account, go to http://localhost:3000/account/signup (or wherever your server is accessible)
 
 You can get additonal help at http://technoweenie.stikipad.com wiki.
-h1.Some remarks
+h1. Some remarks
 
 This almost worked instantly for me! I’m impressed. However, I did have to change line 11 of authenticated_system.rb to include User.find(session[:user])) instead of User.find_by_id(session[:user])), because Ruby wouldn’t recognize that function. Dunno why, I thought I had seen it before…
 

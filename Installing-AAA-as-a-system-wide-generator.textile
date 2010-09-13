@@ -1,10 +1,11 @@
 
-
 While acts_as_authenticated installs as a plugin, it really is a generator . This means that you script/plugin install it, run the generator, and then have no further use for the plugin in that app. Now this seemed a bit silly to me. Not that I question Rick’s choice to make AAA a plugin, it is the easiest way of distributing the code, and the least hassle for the user. But I now use AAA for all app’s that need authentication, so I have to install; generate; delete AAA every time…
 
 But wait, acts_as_authenticated IS a generator! (Or rather, 3 generators) So why not install it as a generator? This is exactly what I did, and here is how i did it:
 Installing AAA as a generator, the lazy way.
 
+<code>
+</pre>
 cd ~
 mkdir -p .rails/generators
 rails temp
@@ -14,19 +15,22 @@ cd vendor/plugins/acts_as_authenticated/generators/
 mv * ~/.rails/generators/
 cd ~
 rm -rf temp
-
+</pre>
+</code>
 That’s it! You now have acts_as_authenticated installed as a generator for all your apps. This is not very elegant, obviously, and not easy to maintain. So lets try it again, this time slightly more elegant.
 Installing AAA as a generator, the subversion way.
 
 Right, lets do that again, this time using subversion directly.
-
+<code>
+<pre>
 cd ~
 mkdir -p .rails/generators
 cd .rails/generators
 svn co http://svn.techno-weenie.net/projects/plugins/acts_as_authenticated/generators/authenticated/ authenticated
 svn co http://svn.techno-weenie.net/projects/plugins/acts_as_authenticated/generators/authenticated_mailer/ authenticated_mailer
 svn co http://svn.techno-weenie.net/projects/plugins/acts_as_authenticated/generators/authenticated_migration/ authenticated_migration
-
+</pre>
+</code>
 There we go. We now have acts_as_authenticated installed, and it’s version controlled.
 
 You can install all svn controlled generators this way. So here lies the next part! After a while, you might have dozens of generators installed, and you’ll need to cd <generator name>; svn up each and every one separately to keep them up to date.

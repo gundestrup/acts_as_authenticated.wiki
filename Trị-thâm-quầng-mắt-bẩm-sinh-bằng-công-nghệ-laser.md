@@ -1,6 +1,6 @@
 Thâm quầng mắt bẩm sinh do di truyền là nguyên nhân khiến khuôn mặt bạn luôn mệt mỏi già nua. Bạn đang muốn chữa thâm quầng mắt bẩm sinh nhanh chóng và bạn cần tìm phương pháp nào thực sự tốt để thực hiện. Cách trị thâm quầng mắt bẩm sinh bằng công nghệ laser là 1 trong những giải pháp xua tan vết thâm quầng mắt hiệu quả nhanh chóng và được nhiều người sử dụng.
 
-**##Cách trị thâm quầng mắt bẩm sinh là gì##**
+**## Cách trị thâm quầng mắt bẩm sinh là gì**
 
 Thâm quầng mắt do di truyền là hiện tượng mắt bị thâm quầng do di truyền từ gen của những người thân trong gia đình. Nguyên nhân là do các sắc tố melanin ứ đọng nhiều ở vùng quầng mắt mà biểu hiện rõ ràng nhất là việc bọng mắt quầng mắt bị thâm sạm xấu xí.
 
@@ -17,8 +17,6 @@ Chính vì vậy có thể thấy để điều trị thâm quầng mắt bẩm 
 
 Cách trị thâm quầng mắt hiệu quả bằng công nghệ laser
 Công nghệ laser sử dụng tinh chất laser được chiết xuất hoàn toàn từ các nguyên liệu tự nhiên có tác dụng thẩm thấu tái tạo các tế bào da  vùng mắt đồng thời giảm sự phát triển của các sắc tố melanin giúp vùng da quanh mắt sáng mịn hơn không còn những vết thâm già nua xấu xí.
-
-cách trị thâm quầng mắt bẩm sinh 3
 
 **##Trị thâm quầng mắt bằng công nghệ laser**
 

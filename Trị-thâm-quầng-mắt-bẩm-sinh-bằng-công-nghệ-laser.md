@@ -24,4 +24,4 @@ Bên cạnh sử dụng tinh chất laser công nghệ này còn kết hợp chi
 
 Trong quá trình điều trị khách hàng sẽ được đeo kính chuyên dụng bảo vệ cho mắt nên hoàn toàn không ảnh hưởng đến thị lực. Hiện nay, công nghệ laser – cách [trị thâm quầng mắt bẩm sinh](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser) tối ưu hiện được ứng dụng thành công tại Bệnh viện Thẩm mỹ Kangnam được thực hiện bởi đội ngũ bác sĩ có trình độ cao và kinh nghiệm thẩm mỹ dày dặn đã và đang sự hài lòng cho hàng nghìn khách hàng
 Gợi ý tham khảo:
-[https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bằng-laser-giá-bao-nhiêu](Trị thâm quầng mắt bằng laser giá bao nhiêu)?
+(Trị thâm quầng mắt bằng laser giá bao nhiêu)[https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bằng-laser-giá-bao-nhiêu]?

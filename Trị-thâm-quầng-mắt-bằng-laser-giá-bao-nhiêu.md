@@ -26,19 +26,13 @@ Với bước sóng êm dịu và thiết bị bảo vệ an toàn KH không c�
 Ngoài những ưu đãi tri ân khách hàng thì khi thực hiện trị thâm quầng mắt bằng laser, khách hàng sẽ nhận được những wu điểm tuyệt vời sau mà có thể khó có một nơi nào khác làm được như thế:
 [[http://imageshack.com/a/img924/2299/DTYW61.jpg]]
 
-/Không đau, không xâm lấn, không cần thời gian nghỉ dưỡng/
-
-/Hiệu quả với nhiều tone da khác nhau./
-
-/Tiết kiệm thời gian/
-
-/Liệu trình linh hoạt, tùy theo tình trạng da của khách hàng/
-
-/Chi phí hợp lý, liệu trình có khoảng cách phù hợp với người ở xa/
-
-/Chất lượng chùm tia đạt chuẩn nhất trong các công nghệ Laser hiện nay/
-
-/Ngoài ra còn làm se khít chân lông, tăng độ đàn hồi và săn chắc hơn./
+Không đau, không xâm lấn, không cần thời gian nghỉ dưỡng
+Hiệu quả với nhiều tone da khác nhau.
+Tiết kiệm thời gian
+Liệu trình linh hoạt, tùy theo tình trạng da của khách hàng
+Chi phí hợp lý, liệu trình có khoảng cách phù hợp với người ở xa
+Chất lượng chùm tia đạt chuẩn nhất trong các công nghệ Laser hiện nay
+Ngoài ra còn làm se khít chân lông, tăng độ đàn hồi và săn chắc hơn.
 
 Một vài lưu ý nhỏ để đảo được hiệu quả điều trị do tùy vào thể trạng từng khách hàng như sau:  
 Điều trị thâm quầng mắt bằng laser an toàn cho cả bà bầu và phụ nữ cho con bú, tuần lễ điều trị đầu tiên điều trị nên kiêng ăn trứng, thịt bò, rau muống để tránh làm tăng sắc tố trên da.

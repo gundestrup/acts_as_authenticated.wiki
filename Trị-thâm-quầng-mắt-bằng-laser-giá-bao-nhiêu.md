@@ -22,7 +22,7 @@ Với bước sóng êm dịu và thiết bị bảo vệ an toàn KH không c�
 
 ** **Trị thâm quầng mắt bằng laser giá bao nhiêu tiền?**
 
-[Trị thâm quầng mắt bằng laser giá bao nhiêu](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/Trị-thâm-quầng-mắt-bằng-laser-giá-bao-nhiêu)? Chi phí trị thâm quầng mắt bằng laser ở Ngọc Dung hiện nay đang được giảm đến **80% chi phí điều trị** do đó giá cho một lần điều trị thâm quầng mắt chỉ còn 400k. 
+[Trị thâm quầng mắt bằng laser giá bao nhiêu](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bằng-laser-giá-bao-nhiêu)? Chi phí trị thâm quầng mắt bằng laser ở Ngọc Dung hiện nay đang được giảm đến **80% chi phí điều trị** do đó giá cho một lần điều trị thâm quầng mắt chỉ còn 400k. 
 Ngoài những ưu đãi tri ân khách hàng thì khi thực hiện trị thâm quầng mắt bằng laser, khách hàng sẽ nhận được những wu điểm tuyệt vời sau mà có thể khó có một nơi nào khác làm được như thế:
 [[http://imageshack.com/a/img924/2299/DTYW61.jpg]]
 

@@ -38,4 +38,5 @@ Một vài lưu ý nhỏ để đảo được hiệu quả điều trị do tù
 Điều trị thâm quầng mắt bằng laser an toàn cho cả bà bầu và phụ nữ cho con bú, tuần lễ điều trị đầu tiên điều trị nên kiêng ăn trứng, thịt bò, rau muống để tránh làm tăng sắc tố trên da.
 Tránh dùng nước ấm hay nóng vệ sinh vùng da
 Bôi kem dưỡng ẩm chuyên biệt cho da vùng mắt
-Gợi ý: [trị thâm quầng mắt bẩm sinh](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)
+
+Gợi ý: [trị thâm quầng mắt bẩm sinh bằng công nghệ laser](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)

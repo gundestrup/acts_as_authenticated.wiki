@@ -4,7 +4,7 @@ Thâm quầng mắt bẩm sinh do di truyền là nguyên nhân khiến khuôn m
 
 Thâm quầng mắt do di truyền là hiện tượng mắt bị thâm quầng do di truyền từ gen của những người thân trong gia đình. Nguyên nhân là do các sắc tố melanin ứ đọng nhiều ở vùng quầng mắt mà biểu hiện rõ ràng nhất là việc bọng mắt quầng mắt bị thâm sạm xấu xí.
 
-Để tìm ra cách trị thâm quầng mắt bẩm sinh nhiều chị em đã phải đau đầu dùng đủ mọi cách với mong muốn thoát khỏi “đôi mắt gấu trúc”
+Để tìm ra cách [trị thâm quầng mắt bẩm sinh](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser) nhiều chị em đã phải đau đầu dùng đủ mọi cách với mong muốn thoát khỏi “đôi mắt gấu trúc”
 ![Thâm quầng mắt khiến khuôn mặt già nua xấu xí](http://imageshack.com/a/img923/9273/pEujN6.jpg)
 
 Chị Hà (Cần Thơ) chia sẻ: Tôi bị thâm quầng mắt bẩm sinh do bị di truyền từ mẹ dù đã dùng rất nhiều các chữa trị nhưng không có tác dụng. Từ việc dùng tinh dầu trị thâm cho đến các nguyên liệu tự nhiên. Vết thâm quầng măt chỉ thuyên giảm chứ không hoàn toàn biến mất hẳn sau đó lại tái phát khiến tôi rất thất vọng.
@@ -22,6 +22,6 @@ Công nghệ laser sử dụng tinh chất laser được chiết xuất hoàn t
 
 Bên cạnh sử dụng tinh chất laser công nghệ này còn kết hợp chiếu đèn ánh sáng New E – Light đa năng giúp kích thích tuần hoàn máu dưới da vùng mắt hỗ trợ sản sinh collagen giúp da săn chắc sáng mịn, giảm vết thâm đồng thời giảm bọng mắt hiệu quả.
 
-Trong quá trình điều trị khách hàng sẽ được đeo kính chuyên dụng bảo vệ cho mắt nên hoàn toàn không ảnh hưởng đến thị lực. Hiện nay, công nghệ laser – cách [trị thâm quầng mắt bẩm sinh](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser) tối ưu hiện được ứng dụng thành công tại Bệnh viện Thẩm mỹ Kangnam được thực hiện bởi đội ngũ bác sĩ có trình độ cao và kinh nghiệm thẩm mỹ dày dặn đã và đang sự hài lòng cho hàng nghìn khách hàng
+Trong quá trình điều trị khách hàng sẽ được đeo kính chuyên dụng bảo vệ cho mắt nên hoàn toàn không ảnh hưởng đến thị lực. Hiện nay, công nghệ laser – cách trị thâm quầng mắt bẩm sinh tối ưu hiện được ứng dụng thành công tại Bệnh viện Thẩm mỹ Kangnam được thực hiện bởi đội ngũ bác sĩ có trình độ cao và kinh nghiệm thẩm mỹ dày dặn đã và đang sự hài lòng cho hàng nghìn khách hàng
 
 Gợi ý tham khảo: [Trị thâm quầng mắt bằng laser giá bao nhiêu](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bằng-laser-giá-bao-nhiêu)?

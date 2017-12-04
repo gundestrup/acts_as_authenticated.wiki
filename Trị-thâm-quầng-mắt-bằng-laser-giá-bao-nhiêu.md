@@ -39,4 +39,5 @@ Một vài lưu ý nhỏ để đảo được hiệu quả điều trị do tù
 Tránh dùng nước ấm hay nóng vệ sinh vùng da
 Bôi kem dưỡng ẩm chuyên biệt cho da vùng mắt
 
-Gợi ý: [trị thâm quầng mắt bẩm sinh bằng công nghệ laser](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)
+Gợi ý: [Trị thâm quầng mắt bẩm sinh bằng công nghệ laser](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)
+Gợi ý: [Cách chống thâm quầng mắt hiệu quả](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/chống-thâm-quầng-mắt-hiệu-quả-thực-hiện-ngay-tại-nhà)

@@ -43,4 +43,4 @@ Một vài lưu ý nhỏ để đảo được hiệu quả điều trị do tù
 Tránh dùng nước ấm hay nóng vệ sinh vùng da
 Bôi kem dưỡng ẩm chuyên biệt cho da vùng mắt
 
-_Xem nhiều hơn tại: [trị thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/Trị-thâm-quầng-mắt)_
+_[Trang chủ](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki)_

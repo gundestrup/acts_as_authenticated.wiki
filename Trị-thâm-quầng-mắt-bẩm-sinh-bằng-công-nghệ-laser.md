@@ -26,4 +26,4 @@ Gợi ý tham khảo: [Trị thâm quầng mắt bằng laser giá bao nhiêu](h
 
 Trong quá trình điều trị khách hàng sẽ được đeo kính chuyên dụng bảo vệ cho mắt nên hoàn toàn không ảnh hưởng đến thị lực. Hiện nay, công nghệ laser – cách trị thâm quầng mắt bẩm sinh tối ưu hiện được ứng dụng thành công tại Bệnh viện Thẩm mỹ Kangnam được thực hiện bởi đội ngũ bác sĩ có trình độ cao và kinh nghiệm thẩm mỹ dày dặn đã và đang sự hài lòng cho hàng nghìn khách hàng
 
-_Xem nhiều hơn tại: [trị thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/Trị-thâm-quầng-mắt)_
+_[Trang chủ](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki)_

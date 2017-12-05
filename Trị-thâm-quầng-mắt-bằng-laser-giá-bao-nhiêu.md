@@ -34,11 +34,13 @@ Chi phí hợp lý, liệu trình có khoảng cách phù hợp với người �
 Chất lượng chùm tia đạt chuẩn nhất trong các công nghệ Laser hiện nay
 Ngoài ra còn làm se khít chân lông, tăng độ đàn hồi và săn chắc hơn.
 
+Gợi ý: [Trị thâm quầng mắt bẩm sinh bằng công nghệ laser](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)
+
+Gợi ý: [Cách chống thâm quầng mắt hiệu quả](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/chống-thâm-quầng-mắt-hiệu-quả-thực-hiện-ngay-tại-nhà)
+
 Một vài lưu ý nhỏ để đảo được hiệu quả điều trị do tùy vào thể trạng từng khách hàng như sau:  
 Điều trị thâm quầng mắt bằng laser an toàn cho cả bà bầu và phụ nữ cho con bú, tuần lễ điều trị đầu tiên điều trị nên kiêng ăn trứng, thịt bò, rau muống để tránh làm tăng sắc tố trên da.
 Tránh dùng nước ấm hay nóng vệ sinh vùng da
 Bôi kem dưỡng ẩm chuyên biệt cho da vùng mắt
 
-Gợi ý: [Trị thâm quầng mắt bẩm sinh bằng công nghệ laser](https://github.com/gundestrup/acts_as_authenticated/wiki/Trị-thâm-quầng-mắt-bẩm-sinh-bằng-công-nghệ-laser)
-
-Gợi ý: [Cách chống thâm quầng mắt hiệu quả](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/chống-thâm-quầng-mắt-hiệu-quả-thực-hiện-ngay-tại-nhà)
+_Xem nhiều hơn tại: [trị thâm quầng mắt](https://github.com/nguoivinhlong/cach-tri-tham-quang-mat/wiki/Trị-thâm-quầng-mắt)_

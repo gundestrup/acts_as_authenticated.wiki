@@ -9,6 +9,8 @@ Thâm quầng mắt do di truyền là hiện tượng mắt bị thâm quầng 
 
 Chị Hà (Cần Thơ) chia sẻ: Tôi bị thâm quầng mắt bẩm sinh do bị di truyền từ mẹ dù đã dùng rất nhiều các chữa trị nhưng không có tác dụng. Từ việc dùng tinh dầu trị thâm cho đến các nguyên liệu tự nhiên. Vết thâm quầng măt chỉ thuyên giảm chứ không hoàn toàn biến mất hẳn sau đó lại tái phát khiến tôi rất thất vọng.
 
+>>> Đăng ký trị thâm quầng mắt [tại đây](https://docs.google.com/forms/d/e/1FAIpQLScGoYGuwQtsJEhJdOioa2267I9ktNl1-IlF9n0cNxJRkOGN2A/viewform)
+
 Chị Hòa (Lạng Sơn) chia sẻ: Tôi cũng đã tìm mọi cách trị thâm quầng mắt bẩm sinh nhưng hoàn toàn không có tác dụng, nếu có cũng chỉ là tác dụng tam thời chứ không thể được lâu dài. Chính vì vậy tôi nghĩ rằng việc điều trị viết thâm quầng mắt là khó có thể trị dứt điểm được.
 
 ![Trị thâm quầng mắt bẩm sinh bằng công nghệ nào](http://imageshack.com/a/img922/9348/p63GI3.jpg)
